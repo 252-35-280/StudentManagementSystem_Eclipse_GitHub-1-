@@ -1,0 +1,9 @@
+target/
+*.class
+*.db
+*.sqlite
+.idea/
+.project
+.classpath
+.settings/
+.DS_Store
